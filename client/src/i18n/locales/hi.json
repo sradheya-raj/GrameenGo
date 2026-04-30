@@ -1,0 +1,20 @@
+{
+  "login_as_user": "उपयोगकर्ता के रूप में लॉगिन करें",
+  "login_as_driver": "ड्राइवर के रूप में लॉगिन करें",
+  "login_as_admin": "व्यवस्थापक के रूप में लॉगिन करें",
+  "welcome_back": "वापसी पर स्वागत है",
+  "create_account": "खाता बनाएं",
+  "select_language": "भाषा चुनें",
+  "continue": "जारी रखें",
+  "email": "ईमेल पता",
+  "password": "पासवर्ड",
+  "login": "लॉगिन",
+  "sign_up": "साइन अप करें",
+  "processing": "प्रोसेस हो रहा है...",
+  "full_name": "पूरा नाम",
+  "phone_number": "फ़ोन नंबर",
+  "no_account": "खाता नहीं है? साइन अप करें",
+  "have_account": "पहले से खाता है? लॉगिन करें",
+  "book_vehicle": "वाहन बुक करें",
+  "dashboard": "डैशबोर्ड"
+}

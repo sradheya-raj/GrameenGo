@@ -1,0 +1,20 @@
+{
+  "login_as_user": "Login as User",
+  "login_as_driver": "Login as Driver",
+  "login_as_admin": "Login as Admin",
+  "welcome_back": "Welcome Back",
+  "create_account": "Create Account",
+  "select_language": "Select Language",
+  "continue": "Continue",
+  "email": "Email Address",
+  "password": "Password",
+  "login": "Login",
+  "sign_up": "Sign Up",
+  "processing": "Processing...",
+  "full_name": "Full Name",
+  "phone_number": "Phone Number",
+  "no_account": "Don't have an account? Sign Up",
+  "have_account": "Already have an account? Login",
+  "book_vehicle": "Book Vehicle",
+  "dashboard": "Dashboard"
+}
